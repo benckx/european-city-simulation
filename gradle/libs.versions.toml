@@ -2,7 +2,7 @@
 kotlin = "2.5.0"
 kotlinxCoroutines = "1.11.0"
 kotlinxSerialization = "1.13.0"
-jackson = "2.23.0"
+jackson = "2.23.1"
 kotlinLogging = "8.0.7"
 logback = "1.6.10"
 versionsPlugin = "0.67.0"
